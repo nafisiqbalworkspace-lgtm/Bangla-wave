@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": "song-001",
+    "title": "Amar Sonar Bangla",
+    "artist": "Rabindranath Tagore",
+    "album": "Bangla Collection",
+    "duration": 180,
+    "artwork": "song-001.jpg",
+    "file": "song-001.mp3",
+    "codec": "mp3",
+    "container": "mp3",
+    "bitrate": 320000,
+    "sampleRate": 44100,
+    "bitDepth": null
+  }
+]
